@@ -32,3 +32,30 @@ I'm **Mahmoud Ben Ibrahim (MBI)**, a Full-Stack Developer and team lead who buil
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,redis,js,ts,angular,vue,html,css,bootstrap,tailwind,git,github,githubactions,aws,docker,linux,postman&perline=10" alt="Tech stack" />
 </p>
+
+---
+
+### 🧩 What I Do
+
+| Service | Description |
+| --- | --- |
+| 🖥️ **Frontend Development** | Responsive, interactive interfaces with Angular, Vue.js and modern CSS |
+| ⚙️ **Backend Development** | Robust APIs and server-side apps with PHP and Laravel |
+| 🗄️ **Database Design** | Efficient schemas with MySQL, PostgreSQL and Redis |
+| 📱 **Responsive Design** | Mobile-first experiences on every screen size |
+| ☁️ **Cloud & DevOps** | AWS deployments and CI/CD with GitHub Actions |
+| 🔌 **API Integration** | Third-party integrations and RESTful / GraphQL APIs |
+
+---
+
+### 🌟 Featured Projects
+
+| Project | Type |
+| --- | --- |
+| [AGC Company](https://alliedgreen.sa/) | Full-Stack |
+| [Rafiek Home](https://rafiekhome.com/) | Full-Stack |
+| [CreatoAI](https://live.creatoai.online/ar) | Frontend |
+| [Itlalat Al-Riyadah](https://itlalatalriyadah.com/) | Full-Stack |
+| [ECMP](https://ecmpp.com/) | Frontend |
+
+➡️ More work on [mbitech.net](https://mbitech.net/) and [Mostaql](https://mostaql.com/u/MBI_Developer/portfolio).
