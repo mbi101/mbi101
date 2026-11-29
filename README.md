@@ -11,3 +11,24 @@
 <img src="https://komarev.com/ghpvc/?username=mbi101&color=84cc16&style=flat-square&label=Profile+Views" alt="Profile views" />
 
 </div>
+
+---
+
+### 👨‍💻 About Me
+
+I'm **Mahmoud Ben Ibrahim (MBI)**, a Full-Stack Developer and team lead who builds complete web applications from the ground up — clean, responsive interfaces on the front end and robust, scalable systems on the back end.
+
+- 🚀 **67+** completed projects for **27+** happy clients across **3+** countries
+- 🧠 Backend focus: **PHP / Laravel**, RESTful & GraphQL APIs, clean service architecture
+- 🎨 Frontend: **Angular**, **Vue.js** and modern CSS frameworks, mobile-first
+- ☁️ Deploying on **AWS** with **GitHub Actions** CI/CD
+- 💬 Ask me about Laravel, API design, database performance and team workflows
+- 📫 Reach me through [mbitech.net](https://mbitech.net/)
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,redis,js,ts,angular,vue,html,css,bootstrap,tailwind,git,github,githubactions,aws,docker,linux,postman&perline=10" alt="Tech stack" />
+</p>
