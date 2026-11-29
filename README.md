@@ -76,3 +76,13 @@ I'm **Mahmoud Ben Ibrahim (MBI)**, a Full-Stack Developer and team lead who buil
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mbi101&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" />
 </p>
+
+---
+
+<div align="center">
+
+**Have a project in mind? Let's build something amazing together.**
+
+<a href="https://mbitech.net/"><img src="https://img.shields.io/badge/Hire%20Me-mbitech.net-84CC16?style=for-the-badge" alt="Hire me" /></a>
+
+</div>
